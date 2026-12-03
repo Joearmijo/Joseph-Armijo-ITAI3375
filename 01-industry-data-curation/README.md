@@ -36,7 +36,3 @@ This assignment helped me understand how closely data curation is connected to a
 I learned that developing an effective AI model requires more than selecting an algorithm. It also requires reliable data collection, organization, labeling, and validation.
 
 If I repeated this project, I would compare multiple autonomous vehicle companies and examine a public autonomous driving dataset to better understand the practical challenges of sensor data quality.
-
-## Supporting Documentation
-
-[Full Industry Curation Report](ITAI3375_A01_JosephArmijo.pdf)
