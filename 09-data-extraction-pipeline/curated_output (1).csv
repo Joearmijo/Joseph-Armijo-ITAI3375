@@ -1,0 +1,9 @@
+source_file,source_path,job_title,organization,location,pay,skills,confidence,confidence_label
+posting_01.txt,source_files\posting_01.txt,Data Curation Specialist,Acme Health,"Houston, TX","$68,000 - $82,000","SQL, data documentation, and stakeholder communication",1.0,High
+posting_02.md,source_files\posting_02.md,Senior Data Steward,Northline Freight,"Austin, TX","$95,000","metadata management, governance, and vendor oversight",1.0,High
+posting_03.log,source_files\posting_03.log,Junior Data Analyst,Cedar Systems,"Dallas, TX",$32 - $40,"spreadsheets, reporting, and basic SQL",1.0,High
+posting_04.txt,source_files\posting_04.txt,Data Quality Analyst,Lone Star Energy,"Midland, TX",,"data profiling, quality rules, and Power BI",0.8,Medium
+posting_05.md,source_files\posting_05.md,Metadata Coordinator,Texas State Archives,"Austin, TX","$58,000 - $66,000",,0.8,Medium
+posting_06.txt,source_files\posting_06.txt,AI Data Reviewer,RemoteOps AI,,$27 - $31,"annotation, quality review, and written communication",0.8,Medium
+posting_07.txt,source_files\posting_07.txt,Data Governance Analyst,Rio Grande Credit Union,"Albuquerque, NM","$78,000 - $91,000","SQL, governance, lineage, and compliance documentation",1.0,High
+posting_08.md,source_files\posting_08.md,Training Data Curator,Mesa Robotics,"El Paso, TX","$74,000","Python, labeling guidelines, computer vision data, and QA",1.0,High
