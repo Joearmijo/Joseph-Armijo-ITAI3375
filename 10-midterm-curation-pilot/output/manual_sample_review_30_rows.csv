@@ -1,0 +1,31 @@
+name,pclass,survived,sex,age,fare,cabin,embarked,boat,body,home.dest,review_note
+"Smith, Mr. Lucien Philip",1,0,male,24.0,60.0,C31,S,,,"Huntington, WV",no problem found in sampled fields
+"Peter, Mrs. Catherine (Catherine Rizk)",3,1,female,,22.3583,,C,D,,,missing age; missing cabin; missing home/destination
+"Gavey, Mr. Lawrence",2,0,male,26.0,10.5,,S,,,"Guernsey / Elizabeth, NJ",missing cabin
+"Gale, Mr. Shadrach",2,0,male,34.0,21.0,,S,,,"Cornwall / Clear Creek, CO",missing cabin
+"Vendel, Mr. Olof Edvin",3,0,male,20.0,7.8542,,S,,,,missing cabin; missing home/destination
+"Andersson, Mr. Johan Samuel",3,0,male,26.0,7.775,,S,,,"Hartford, CT",missing cabin
+"Maioni, Miss. Roberta",1,1,female,16.0,86.5,B79,S,8,,,missing home/destination
+"Doling, Miss. Elsie",2,1,female,18.0,23.0,,S,,,Southampton,missing cabin; survived but missing lifeboat value
+"Christy, Mrs. (Alice Frances)",2,1,female,45.0,30.0,,S,12,,London,missing cabin
+"Flynn, Mr. John",3,0,male,,6.95,,Q,,,,missing age; missing cabin; missing home/destination
+"Nilsson, Mr. August Ferdinand",3,0,male,21.0,7.8542,,S,,,,missing cabin; missing home/destination
+"Davies, Mr. Joseph",3,0,male,17.0,8.05,,S,,,"West Bromwich, England Pontiac, MI",missing cabin
+"Hagland, Mr. Ingvald Olai Olsen",3,0,male,,19.9667,,S,,,,missing age; missing cabin; missing home/destination
+"Nieminen, Miss. Manta Josefina",3,0,female,29.0,7.925,,S,,,,missing cabin; missing home/destination
+"Jensen, Mr. Svend Lauritz",3,0,male,17.0,7.0542,,S,,,,missing cabin; missing home/destination
+"Panula, Master. Eino Viljami",3,0,male,1.0,39.6875,,S,,,,missing cabin; missing home/destination
+"Keeping, Mr. Edwin",1,0,male,32.5,211.5,C132,C,,45.0,,missing home/destination
+"Fischer, Mr. Eberhard Thelander",3,0,male,18.0,7.7958,,S,,,,missing cabin; missing home/destination
+"Ali, Mr. Ahmed",3,0,male,24.0,7.05,,S,,,,missing cabin; missing home/destination
+"Kantor, Mr. Sinai",2,0,male,34.0,26.0,,S,,283.0,"Moscow / Bronx, NY",missing cabin
+"Dulles, Mr. William Crothers",1,0,male,39.0,29.7,A18,C,,133.0,"Philadelphia, PA",no problem found in sampled fields
+"Olsen, Mr. Karl Siegwart Andreas",3,0,male,42.0,8.4042,,S,,,,missing cabin; missing home/destination
+"Pekoniemi, Mr. Edvard",3,0,male,21.0,7.925,,S,,,,missing cabin; missing home/destination
+"Kimball, Mr. Edwin Nelson Jr",1,1,male,42.0,52.5542,D19,S,5,,"Boston, MA",no problem found in sampled fields
+"Delalic, Mr. Redjo",3,0,male,25.0,7.8958,,S,,,,missing cabin; missing home/destination
+"Ford, Mrs. Edward (Margaret Ann Watson)",3,0,female,48.0,34.375,,S,,,"Rotherfield, Sussex, England Essex Co, MA",missing cabin
+"Hodges, Mr. Henry Price",2,0,male,50.0,13.0,,S,,149.0,Southampton,missing cabin
+"Deacon, Mr. Percy William",2,0,male,17.0,73.5,,S,,,,missing cabin; missing home/destination
+"McDermott, Miss. Brigdet Delia",3,1,female,,7.7875,,Q,13,,,missing age; missing cabin; missing home/destination
+"Ilieff, Mr. Ylio",3,0,male,,7.8958,,S,,,,missing age; missing cabin; missing home/destination

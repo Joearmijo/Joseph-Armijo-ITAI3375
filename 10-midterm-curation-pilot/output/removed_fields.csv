@@ -1,0 +1,7 @@
+removed_field,reason
+name,Direct personal name; not needed for aggregate survival audit
+ticket,Ticket number can act as an identifier and is not needed for this pilot
+cabin,High missingness and can indirectly reveal ticket location/status
+boat,Post-event rescue variable; leaks outcome and is missing for many records
+body,Body recovery number; sensitive post-event field and mostly missing
+home.dest,Potentially identifying origin/destination free text

@@ -1,0 +1,23 @@
+{
+  "source_name": "Titanic dataset, OpenML dataset 40945, derived from Vanderbilt Biostatistics / Encyclopedia Titanica sources",
+  "download_url": "https://openml.org/data/v1/download/16826755/Titanic.arff",
+  "openml_api": "https://www.openml.org/api/v1/json/data/40945",
+  "records": 1309,
+  "fields": [
+    "pclass",
+    "survived",
+    "name",
+    "sex",
+    "age",
+    "sibsp",
+    "parch",
+    "ticket",
+    "fare",
+    "cabin",
+    "embarked",
+    "boat",
+    "body",
+    "home.dest"
+  ],
+  "license_status": "OpenML metadata lists licence as Public."
+}
