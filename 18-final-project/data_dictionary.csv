@@ -1,0 +1,17 @@
+field,type,meaning
+curated_id,text,Generated encounter key based on source row
+source_row,integer,"One-based original data row, excluding header"
+race,category,Recorded race; Unknown when unavailable
+gender,category,Recorded gender; Unknown when unavailable
+age,category,Ten-year age interval
+time_in_hospital,integer,Length of stay in days
+num_lab_procedures,integer,Laboratory procedures during encounter
+num_procedures,integer,Non-laboratory procedures during encounter
+num_medications,integer,Distinct medications administered
+number_outpatient,integer,Outpatient visits in preceding year
+number_emergency,integer,Emergency visits in preceding year
+number_inpatient,integer,Inpatient visits in preceding year
+number_diagnoses,integer,Number of recorded diagnoses
+diabetesMed,category,Diabetes medication prescribed Yes or No
+readmitted,category,"Source outcome NO, <30 or >30"
+readmitted_30d,integer,"1 if source outcome <30, otherwise 0"
