@@ -1,26 +1,114 @@
-# ITAI 3375 Midterm Pilot: Titanic Curation Pipeline
+# Titanic Dataset Curation Plan and Working Pilot
 
-Student: Joseph Armijo  
-Course: ITAI 3375 Curating Data for AI  
+## Overview
 
-## What this pilot does
-This pilot ingests the Titanic passenger dataset, profiles missingness, runs basic equity/coverage checks, removes fields that are either direct identifiers or too outcome-leaking/sensitive for the pilot, and publishes a curated CSV plus documentation.
+This project demonstrates a complete data curation lifecycle using the Titanic passenger survival dataset. It combines dataset selection, quality auditing, data transformation, governance, and responsible data practices into a reproducible Python workflow.
 
-## How to run
-1. Open a terminal in this folder.
-2. Run: `python run_pipeline.py`
-3. Check the `output/` and `charts/` folders.
+## Objective
 
-The included `data/titanic_raw.csv` is a real data extract from OpenML dataset 40945. Source metadata is in `docs/source_info.json`.
+Develop a documented and queryable classroom dataset without silently removing underrepresented groups, hiding missing values, or retaining unnecessary identifying information.
 
-## Files produced
-- `output/titanic_curated.csv`: queryable curated dataset.
-- `output/field_profile.csv`: missing counts and percentages.
-- `output/equity_checks.csv`: who is in the data, thin/absent groups, uneven quality, and filtering impact.
-- `output/removed_fields.csv`: what the pilot excluded and why.
-- `output/data_dictionary.csv`: field definitions and rules.
-- `output/manual_sample_review_30_rows.csv`: hand sample review.
-- `charts/*.png`: visualizations for the report and presentation.
+## Dataset Selection
 
-## Deliberately excluded from scope
-This pilot does not train a prediction model, impute missing ages, or process a second dataset. It is a curation pilot, not a final production system.
+Three candidate datasets were evaluated using licensing, provenance, quality, coverage, and maintenance.
+
+| Dataset | Decision |
+|---|---|
+| Titanic | Selected |
+| Adult Census Income | Rejected due to additional ethical and fairness concerns |
+| Bank Marketing | Rejected because it presented fewer useful curation challenges |
+
+## Tools and Technologies
+
+- Python
+- pandas
+- Matplotlib
+- Jupyter Notebook
+- CSV and JSON
+- Automated data profiling
+- Manual quality validation
+
+## Curation Workflow
+
+1. Evaluate candidate datasets.
+2. Preserve the original source and metadata.
+3. Profile missing values and duplicate records.
+4. Conduct manual quality and equity checks.
+5. Remove unnecessary and outcome-leaking fields.
+6. Generate derived analytical fields.
+7. Produce curated outputs, documentation, and visualizations.
+
+## Validation Results
+
+| Metric | Result |
+|---|---:|
+| Original records | 1,309 |
+| Original fields | 14 |
+| Curated fields | 12 |
+| Records removed | 0 |
+| Exact duplicate rows | 0 |
+| Manually reviewed records | 30 |
+| Sample records with visible issues | 27 |
+| Overall survival rate | 38.2% |
+
+## Major Quality Findings
+
+| Field | Missing Records | Missing Percentage |
+|---|---:|---:|
+| Body | 1,188 | 90.8% |
+| Cabin | 1,014 | 77.5% |
+| Lifeboat | 823 | 62.9% |
+| Home and destination | 564 | 43.1% |
+| Age | 263 | 20.1% |
+
+Missingness differed considerably between passenger classes. Third-class passengers had the highest age missingness at 29.3%, compared with 12.1% for first class and 5.8% for second class.
+
+## Curation Decisions
+
+Six original fields were excluded: name, ticket, cabin, lifeboat, body number, and home/destination.
+
+Missing values were preserved instead of imputed. No passenger records were removed.
+
+Four fields were generated to improve traceability and analysis:
+
+- Source record identifier
+- Age band
+- Family size
+- Fare per person
+
+## Governance and Responsible Use
+
+The dataset is intended for historical classroom analysis and responsible AI education.
+
+The project documents privacy risks, uneven demographic representation, historical consent limitations, and potential outcome leakage.
+
+OpenML identifies the dataset license as Public, but additional permission verification is recommended before broader redistribution.
+
+## Limitations
+
+The dataset excludes crew members and does not document several demographic characteristics. It is unsuitable for modern operational decisions or broad conclusions about present-day populations.
+
+No machine learning model was trained during this project.
+
+## Reflection
+
+The most surprising finding was how incomplete a widely used educational dataset could be. The quality audit revealed that missingness was particularly severe among third-class passengers.
+
+The hardest decision was determining which fields should be removed without losing important analytical context. Removing incomplete rows would have hidden some of the very problems the project was intended to examine.
+
+If I repeated this project, I would investigate missingness patterns in greater detail, expand the validation process, and compare alternative transformation strategies without automatically deleting incomplete records.
+
+## Supporting Documentation
+
+- [Midterm Project Report](ITAI3375_Midterm_JosephArmijo.pdf)
+- [Midterm Presentation](ITAI3375_Midterm_Presentation_JosephArmijo.pptx)
+- Python curation pipeline
+- Jupyter notebook
+- Data dictionary
+- Quality audit results
+- Equity assessment
+- Visualizations
+
+## Dataset Source
+
+[OpenML Titanic Dataset 40945](https://www.openml.org/d/40945)
